@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app">
+        <section class="card">
+            <p class="tag">My Todo App</p>
+            <h1>Stay organized every day</h1>
+
+            <form id="todoForm" class="form">
+                <input type="text" id="inputBox" placeholder="Enter a task">
+                <button type="submit" id="addBtn">Add Task</button>
+            </form>
+
+            <div class="top-bar">
+                <p id="taskInfo">0 tasks | 0 completed</p>
+                <button type="button" id="resetBtn" class="clear-btn">Clear All</button>
+            </div>
+
+            <ul id="todoList" class="todo-list"></ul>
+            <p id="emptyState" class="empty-state">No tasks yet. Add your first task.</p>
+        </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
